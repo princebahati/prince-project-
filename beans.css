@@ -1,0 +1,54 @@
+/* Basic reset and styling */
+* {
+    margin: 0; /* Remove default margin from all elements */
+    padding: 0; /* Remove default padding from all elements */
+    box-sizing: border-box; /* Include padding and border in element's total width and height */
+}
+
+body {
+    font-family: Arial, sans-serif; /* Set a clean, readable font */
+    line-height: 1.6; /* Increase line spacing for better readability */
+    color: #333; /* Set text color to dark gray */
+}
+
+/* Container for the layout */
+.container {
+    display: flex; /* Use flexbox layout to align children side by side */
+    align-items: center; /* Vertically center items within the container */
+    max-width: 1200px; /* Limit container width */
+    margin: 0 auto; /* Center the container horizontally */
+    padding: 20px; /* Add spacing inside the container */
+    gap: 20px; /* Space between the text and image sections */
+}
+
+/* Text section - takes 50% width */
+.text {
+    flex: 1; /* Allow the text to grow and fill available space */
+    width: 50%; /* Set width to half of the container */
+}
+
+.text p {
+    margin-bottom: 20px; /* Add space below each paragraph */
+    text-align: justify; /* Align text evenly on both sides */
+}
+
+/* Image - takes 50% width */
+.container img {
+    flex: 1; /* Allow the image to grow and fill available space */
+    width: 50%; /* Set image width to half of the container */
+    height: auto; /* Keep image height proportional to width */
+    object-fit: cover; /* Ensure image covers the area without distortion */
+    border-radius: 8px; /* Slightly round the image corners */
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column; /* Stack items vertically on small screens */
+    }
+    
+    .text,
+    .container img {
+        width: 100%; /* Make both text and image take full width */
+    }
+}
